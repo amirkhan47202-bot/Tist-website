@@ -1,0 +1,6 @@
+{
+  "name": "AuraVideo AI Studio",
+  "description": "Modern dark-mode AI Video Studio with Text-to-Video, Face Swap, Audio, Templates, Job Queue, and Gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
